@@ -1,0 +1,134 @@
+<html>
+<head>
+    <meta charset='utf-8'>
+    <title> Exercise 48</title>
+</head>
+<body>
+    <div style =" text-align: center;">
+        <img src="image/Jackson.gif" alt="Jackson Electronics Logo"
+             box-shadow: 10px 10px 20px #888;>
+    </div>
+    <style>
+        body {
+            background-color: #99ccff; 
+            font-family: Arial, sans-serif;
+        }
+    </style>
+    <h1 style ="text-align: center;">Registration Form</h1>
+    <h4 style ="text-align: center;">Register your Jackson Electronics product here</h4>
+    <form>
+        <table align="center" border="0" cellpadding="5" style="width: 750px; border-collapse: collapse;">
+    <tr>
+        <td align="left" style="width: 150px;">First Name:</td>
+        <td style="width: 200px;"><input type="text" name="firstName" style="width: 100%;"></td>
+        <td align="left" style="width: 100px; padding-left: 10px;">Last Name:</td>
+        <td><input type="text" name="lastName" style="width: 100%;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">Address #1:</td>
+        <td colspan="3"><input type="text" name="addr1" style="width: 100%;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">Address #2:</td>
+        <td colspan="3"><input type="text" name="addr2" style="width: 100%;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">City:</td>
+        <td colspan="3" style="white-space: nowrap;">
+            <input type="text" name="city" style="width: 200px;">
+            &nbsp; State: <input type="text" name="state" style="width: 40px;">
+            &nbsp; Zip: <input type="text" name="zip" style="width: 80px;">
+        </td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">Country:</td>
+        <td colspan="3">
+            <input type="text" name="country" value="United States" style="width: 200px;">
+        </td>
+    </tr>
+
+    <tr><td colspan="4"><hr style="border: 1px solid #fc8acb;"></td></tr>
+    <tr>
+        <td align="left" style="width: 150px;">Product:</td>
+        <td colspan="3">
+            <select name="product" style="width: 175px;">
+                <option>ScanMaster</option>
+                <option>PrintPro</option>
+                <option>LinkSys</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td align="left" style="width: 150px;">Date Purchased:</td>
+        <td colspan="3"><input type="text" name="date" style="width: 200px;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">Serial #:</td>
+        <td colspan="3"><input type="text" name="serial" style="width: 200px;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px; vertical-align: top;">Used for:</td>
+        <td colspan="3">
+            <table border ="0" cellpadding ="2" cellspacing="0" style ="width:100% ;">
+                <tr>
+                    <td style = "width: 120px;">
+                        <input type="radio" name="usedFor" value="Home"> Home
+                    </td>
+                    <td>
+                        <input type="radio" name="usedFor" value="Education"> Educational Institution
+                    </td>
+                </tr>
+                <tr>
+                    <td style="width: 120px;">
+                        <input type="radio" name="usedFor" value="Business" checked> Business
+                    </td>
+                    <td>
+                        <input type="radio" name="usedFor" value="Other"> Other</td>
+                </tr>
+                <tr>
+                    <td colspan="2"><input type="radio" name="usedFor" value="Government"> Government</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px; vertical-align: top;">System (check all that apply):</td>
+        <td colspan="3">
+            <table border="0" cellpadding="2" cellspacing="0" style="width: 100%;">
+                <tr>
+                    <td style="width: 120px;">
+                        <input type="checkbox" name="sys" value="Windows"> Windows
+                    </td>
+                    <td>
+                        <input type="checkbox" name="sys" value="UNIX"> UNIX
+                    </td>
+                </tr>
+                <tr>
+                    <td style="width: 120px;">
+                        <input type="checkbox" name="sys" value="Mac"> Macintosh
+                    </td>
+                    <td>
+                        <input type="checkbox" name="sys" value="Other"> Other
+                    </td>
+                </tr>
+
+            </table>
+        </td>
+    </tr>
+    <tr><td colspan="4"><hr style="border: 1px solid #fc8acb;"></td></tr>
+    <tr>
+        <td align="left" style="width: 150px; vertical-align: top;">Comments?:</td>
+        <td colspan="3">
+            <textarea name="comments" rows="6" style="width: 100%;"></textarea>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="4" align="center">
+            <input type="button" value="Click to register" onclick="alert('Registration successful!')">
+            <input type="reset" value="Click to cancel">
+        </td>
+</table>   
+    </form>
+</body>
+</html>
